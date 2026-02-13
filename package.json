@@ -1,0 +1,22 @@
+{
+  "name": "txtr-tool",
+  "version": "1.0.0",
+  "description": "TEXTR - Typography art tool for generating vector text graphics and animations",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "p5": "^2.2.1",
+    "paper": "^0.12.18",
+    "tweakpane": "^4.0.5",
+    "simplex-noise": "^4.0.3",
+    "fontkit": "^2.0.4"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "vite-plugin-wasm": "^3.4.1"
+  }
+}
